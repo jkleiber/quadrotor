@@ -4,11 +4,6 @@
 [attr]lockonly lockable
 [attr]lfs filter=lfs diff=lfs merge=binary -text
 [attr]lfstext filter=lfs diff=lfstext merge=lfstext -text
-# Unreal Engine file types.
-*.uasset lock
-*.umap lock
-*.locres lfs
-*.locmeta lfs
 # Steam Audio files
 *.phononscene lfs
 *.probebox lfs
